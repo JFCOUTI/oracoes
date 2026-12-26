@@ -4,7 +4,7 @@ Orações católicas em português e latim, para ler no celular mesmo sem intern
 
 Página: https://jfcouti.github.io/oracoes/
 
-Ao mudar qualquer arquivo, troque também o número da versão (`oracoes-v16`) no começo de `sw.js`, para que os aparelhos com o app instalado recebam a atualização.
+Ao mudar qualquer arquivo, troque também o número da versão (`oracoes-v17`) no começo de `sw.js`, para que os aparelhos com o app instalado recebam a atualização.
 
 As fontes Alegreya e Alegreya SC usam a licença SIL Open Font (`LICENCA-FONTES.txt`).
 
