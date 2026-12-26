@@ -1,6 +1,6 @@
 # Orações de proteção
 
-Orações católicas em português e latim, para ler no celular mesmo sem internet. A Via Sacra abre só às sextas-feiras.
+Orações católicas em português e latim, para ler no celular mesmo sem internet. A Via Sacra abre só às sextas-feiras, e a Ladainha da Humildade, só aos sábados.
 
 Página: https://jfcouti.github.io/oracoes/
 
